@@ -43,23 +43,39 @@ void Bubble_sortByPriority(){
 		 }
 	 }
 }
-
-void Insertion_sortByPID(){
-	
+void InsertionSortByPid(Process table[],int n){
+	int i,j,a[50];
+	for(i=1;i<count;i++){
+		int temp=a[i];
+		j=1-i;
+		while(j>=0&&a[j]>temp){
+			a[j+1]=a[j];
+			j=j-1;
+		}
+		a[j+1]=temp;
+	}
 }
-
-void Shell_sortByBST(){
-	
-	
+void shellSortByBT(Process table[],int n){
+	int i,j;
+	for(int gap=count/2;gap>0;gap=gap/2){
+		for(i=gap;i<count;i++){
+			j=1;
+		}
+	}
 }
-
-void Linear_searchByPID(){
-
+void linearSearchByPid(Process table[],int n){
+    int pid,i,found=0;
+    for(i=0;i<count;i++) {
+        if(table[i].id==pid){
+            found = 1;
+            break;
+        }
+    }
 }
-
-void Binary_searchBYPID(){
-
-			
+void BinarySearchByPid(Process table[],int n){
+	for(int i=1;i<count;i=i*2){
+		printf("i:%d\n",i);
+	}
 }
 
 int main(){
@@ -82,4 +98,5 @@ int main(){
   } 
  }
 }
+
 
